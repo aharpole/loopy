@@ -10,10 +10,10 @@ struct LoopyApp: App {
     var body: some Scene {
         WindowGroup {
             ContentView()
-                .frame(minWidth: 900, minHeight: 650)
+                .frame(minWidth: 560, minHeight: 400)
         }
-        .windowStyle(.hiddenTitleBar)
-        .defaultSize(width: 1120, height: 760)
+        .windowToolbarStyle(.unified)
+        .defaultSize(width: 820, height: 560)
         .commands {
             CommandGroup(after: .appInfo) {
                 if let updater {
