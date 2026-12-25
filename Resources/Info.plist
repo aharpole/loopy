@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDisplayName</key>
+	<string>Loopy</string>
+	<key>CFBundleExecutable</key>
+	<string>Loopy</string>
+	<key>CFBundleIconFile</key>
+	<string>Loopy.icns</string>
+	<key>CFBundleIdentifier</key>
+	<string>com.loopy.gifstudio</string>
+	<key>CFBundleName</key>
+	<string>Loopy</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.0</string>
+	<key>CFBundleVersion</key>
+	<string>1</string>
+	<key>LSApplicationCategoryType</key>
+	<string>public.app-category.video</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>13.0</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSPrincipalClass</key>
+	<string>NSApplication</string>
+	<key>SUFeedURL</key>
+	<string>https://github.com/aharpole/loopy/releases/latest/download/appcast.xml</string>
+	<key>SUPublicEDKey</key>
+	<string>xZwysi9RjVYE8C263RILsynKeLAqEuE4Yb946Yyc0OM=</string>
+	<key>SURequireSignedFeed</key>
+	<true/>
+</dict>
+</plist>
