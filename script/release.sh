@@ -22,6 +22,9 @@ fi
 export SIGN_IDENTITY=${SIGN_IDENTITY:-808E1617F7D8A51026DDC464ADF8FAEC457E7C81}
 script/build-app.sh
 cmp Resources/Info.plist "$app/Contents/Info.plist"
+for key in SURequireSignedFeed SUVerifyUpdateBeforeExtraction; do
+  [[ $(plutil -extract "$key" raw "$app/Contents/Info.plist") == true ]] || { echo "Missing required Sparkle setting $key" >&2; exit 1; }
+done
 for arch in arm64 x86_64; do lipo -archs "$app/Contents/MacOS/Loopy" | grep -qw "$arch"; done
 [[ $("$tools/generate_keys" --account "$account" -p) == "$(read_key SUPublicEDKey)" ]]
 mkdir "$out"

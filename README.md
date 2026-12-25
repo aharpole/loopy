@@ -12,7 +12,7 @@ Loopy is free and open source under the [MIT license](LICENSE). See [Releasing](
 
 ## Build and run
 
-Requires macOS 13 or later and full Xcode. The build script will find the standard Xcode install even when Command Line Tools are selected globally; set `DEVELOPER_DIR` if Xcode is installed somewhere nonstandard.
+Requires macOS 13 or later and Xcode 26 or later for Icon Composer support. The build script will find the standard Xcode install even when Command Line Tools are selected globally; set `DEVELOPER_DIR` if Xcode is installed somewhere nonstandard.
 
 ```sh
 script/build-app.sh          # builds build/Loopy.app

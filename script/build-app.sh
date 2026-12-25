@@ -48,17 +48,13 @@ tmp=$(mktemp -d build/stage.XXXXXX)
 trap 'rm -rf "$tmp"' EXIT
 app="$tmp/Loopy.app"
 contents="$app/Contents"
-icons="$tmp/Loopy.iconset"
-mkdir -p "$icons" "$contents"/{MacOS,Resources,Frameworks}
-for size in 16 32 128 256 512; do
-  for scale in 1 2; do
-    suffix=""
-    if [[ $scale == 2 ]]; then suffix=@2x; fi
-    sips -z $((size*scale)) $((size*scale)) Resources/Loopy.png \
-      --out "$icons/icon_${size}x${size}$suffix.png" >/dev/null
-  done
+mkdir -p "$contents"/{MacOS,Resources,Frameworks}
+xcrun actool Resources/Loopy.icon --compile "$contents/Resources" \
+  --platform macosx --minimum-deployment-target 13.0 --app-icon Loopy \
+  --output-partial-info-plist "$tmp/icon.plist" --output-format human-readable-text
+for key in CFBundleIconFile CFBundleIconName; do
+  [[ $(plutil -extract "$key" raw "$tmp/icon.plist") == "$(plutil -extract "$key" raw Resources/Info.plist)" ]]
 done
-iconutil -c icns "$icons" -o "$contents/Resources/Loopy.icns"
 cp Resources/Info.plist "$contents"
 cp "$bin/Loopy" "$contents/MacOS/"
 cp "$sparkle/LICENSE" "$contents/Resources/Sparkle-LICENSE.txt"

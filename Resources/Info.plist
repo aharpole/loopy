@@ -7,7 +7,9 @@
 	<key>CFBundleExecutable</key>
 	<string>Loopy</string>
 	<key>CFBundleIconFile</key>
-	<string>Loopy.icns</string>
+	<string>Loopy</string>
+	<key>CFBundleIconName</key>
+	<string>Loopy</string>
 	<key>CFBundleIdentifier</key>
 	<string>com.loopy.gifstudio</string>
 	<key>CFBundleName</key>
@@ -15,9 +17,9 @@
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
-	<string>1.0</string>
+	<string>1.0.1</string>
 	<key>CFBundleVersion</key>
-	<string>1</string>
+	<string>2</string>
 	<key>LSApplicationCategoryType</key>
 	<string>public.app-category.video</string>
 	<key>LSMinimumSystemVersion</key>
@@ -31,6 +33,8 @@
 	<key>SUPublicEDKey</key>
 	<string>xZwysi9RjVYE8C263RILsynKeLAqEuE4Yb946Yyc0OM=</string>
 	<key>SURequireSignedFeed</key>
+	<true/>
+	<key>SUVerifyUpdateBeforeExtraction</key>
 	<true/>
 </dict>
 </plist>
